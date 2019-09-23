@@ -1,9 +1,12 @@
 How to use The program.
-
+<br>
 Through out the whole program it gives directions and tells users everything they need to do.
 Though there are still points where things are left out.
-
-==========================First start up===============================
+<br>
+<br>
+=First start up=
+<br>
+<br>
 When first starting up the application there will be a few things that need to be done first
 
 1) the program will need to be ran in administrative mode. If not it will not function properly
@@ -13,7 +16,11 @@ with this it will also ask for the directory for your minecraft folder.
 This will usually be found at C:/User/(Account)/Appdata/Roaming/.Minecraft
 
 after this the set up will be completed and will require only a bit of input when it starts up.
-============================= Tid bits=================================
+<br>
+<br>
+=Tid bits=
+<br>
+<br>
 For the console version which at current is the only one there are ways to delete mod packs
 when being requested on selecting a mod pack, if you type in the mod pack's name and the ( x)
 it will then proceed to delete the mod pack from the directory.
